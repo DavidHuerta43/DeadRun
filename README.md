@@ -68,7 +68,7 @@ being refined.
 
 ## Credits
 
--   **Game design & development:** DEAD RUN team
+-   **Game design & development:** David Huerta (me)
 -   **Engine:** Custom HTML5 Canvas engine with vanilla JavaScript
 -   **Art and audio:** See the in-game Credits screen for the current
     attribution and development status.
