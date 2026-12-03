@@ -33,7 +33,7 @@ extraction point.
 ## How to run
 
 1.  Download or clone this repository.
-2.  Open `dead-run.html` in a modern desktop browser.
+2.  Open `DeadRun.html` in a modern desktop browser.
 3.  No installation or build step is required for the standalone HTML
     version.
 
